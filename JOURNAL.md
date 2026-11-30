@@ -3,7 +3,7 @@ title: "4-DOF Hybrid Robotic Arm"
 github: "https://github.com/jomyjoachim-blip/4dof-hybrid-robotic-arm-v1/tree/main"
 description: "A 4-DOF robotic arm powered by ~20kg.cm and ~10kg.cm servos, controlled by an ESP32-S3 on a custom Power supply and channeling PCB. Features a hybrid switching between manual control and real-time AI camera tracking, with hollow 3D-printed links for clean cable routing. The main reason for building the project is to gradually be able to build a full scale humanoid robot, where this is the first part of it. "
 created_at: "2026-11-25"
-total_time: "2h"
+total_time: "2h 30m"
 ---
 
 # November 25, 2026: Created the GitHub Repository, and created the repo folders.
@@ -51,3 +51,23 @@ lastly, added rigid joint to the base, and revolute to the dof-1.
 Timelapse: https://lapse.hackclub.com/timelapse/p_742xr3JMV9
 
 **Total time spent: 1h 24m**
+
+# November 29, 2026: Made a control knob
+<!-- fabricate:entry 4191 -->
+
+Made a control knob using motion link, to control the joints in the digital simulation.
+Made for an easy control, won't be there in the final print.
+
+Timelapse: https://lapse.hackclub.com/timelapse/dlH3n2TmpF7k
+
+**Total time spent: 12m**
+
+# November 30, 2026: Added more fillets and a wall to prevent sliding.
+<!-- fabricate:entry 4258 -->
+
+Added more fillets to make the structure much stronger, and better.
+Also added a wall to the bottom side of the Base_lid to prevent sliding, though they will be still fixed using m3 bolt.
+
+Timelapse: https://lapse.hackclub.com/timelapse/l4108S5wNc6W
+
+**Total time spent: 18m**
