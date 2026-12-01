@@ -3,7 +3,7 @@ title: "4-DOF Hybrid Robotic Arm"
 github: "https://github.com/jomyjoachim-blip/4dof-hybrid-robotic-arm-v1/tree/main"
 description: "A 4-DOF robotic arm powered by ~20kg.cm and ~10kg.cm servos, controlled by an ESP32-S3 on a custom Power supply and channeling PCB. Features a hybrid switching between manual control and real-time AI camera tracking, with hollow 3D-printed links for clean cable routing. The main reason for building the project is to gradually be able to build a full scale humanoid robot, where this is the first part of it. "
 created_at: "2026-11-25"
-total_time: "2h 30m"
+total_time: "3h 24m"
 ---
 
 # November 25, 2026: Created the GitHub Repository, and created the repo folders.
@@ -71,3 +71,27 @@ Also added a wall to the bottom side of the Base_lid to prevent sliding, though 
 Timelapse: https://lapse.hackclub.com/timelapse/l4108S5wNc6W
 
 **Total time spent: 18m**
+
+# December 1, 2026: Finalized the required servos.
+<!-- fabricate:entry 4306 -->
+
+Today, I finalized on which all servos to use. Also, upgraded to 6DOF instead of 4DOF.
+Also saved the links of each servo needed, and downloaded the 3D model of each.
+Servos Chosen:
+
+1. DOF1-Base/Rotation: 60KG DS5160, single shaft
+2. DOF2-Shoulder: 150KG RDS51150, dual shaft
+3. DOF3-Elbow: 60KG RDS5160, dual shaft
+4. DOF4-Pitch: 35KG RDS3235, dual shaft
+5. DOF5-Roll: 20KG DS3218, single shaft
+6. DOF6-Gripper: 15KG DS3115MG, single shaft
+
+Also, chose METECH 12V 20Amp SMPS as the the Power Supply Unit.
+
+Extras:
+## Downloaded the 3D files of the SMPS and each servos.
+## Added 2 more DOFs, making a total of 6DOF, added pitch and roll to the tip.
+
+Timelapse: https://lapse.hackclub.com/timelapse/jQNLByNRJac6
+
+**Total time spent: 54m**
